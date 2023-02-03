@@ -48,7 +48,7 @@ Only one of the the following features is required to achieve an outstanding app
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](https://github.com/BNU-CO453/FridayApps/blob/master/ConsoleAppProject/Images/App01-01.png)
+![Screen Shot](https://github.com/BNU-CO453/FridayApps/blob/master/ConsoleAppProject/Images/App01-02.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)

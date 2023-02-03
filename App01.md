@@ -39,7 +39,9 @@ Only one of the the following features is required to achieve an outstanding app
 ## UML Design
 ### Activity Diagrams
 Initially the program can start out as simple as possible
+
 ![Initial Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/AD_MilesToFeet.jpg)      
+
 The final program is more complex.
 
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
